@@ -18,3 +18,4 @@ dependencyResolutionManagement {
 rootProject.name = "TossAndroidSdk"
 include(":app")
 include(":login-sdk")
+include(":login-sdk-compose")
