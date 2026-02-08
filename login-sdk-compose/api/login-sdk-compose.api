@@ -1,0 +1,15 @@
+public final class com/vivarepublica/loginsdk/compose/RememberTossLoginKt {
+	public static final fun rememberTossLogin (Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)Lcom/vivarepublica/loginsdk/compose/TossLoginState;
+}
+
+public final class com/vivarepublica/loginsdk/compose/TossLoginComposablesKt {
+	public static final fun rememberIsTossLoginAvailable (Landroidx/compose/runtime/Composer;I)Z
+}
+
+public final class com/vivarepublica/loginsdk/compose/TossLoginState {
+	public static final field $stable I
+	public final fun clearResult ()V
+	public final fun getResult ()Lcom/vivarepublica/loginsdk/model/TossLoginResult;
+	public final fun launch (Lcom/vivarepublica/loginsdk/TossLoginParams;)V
+}
+
